@@ -1,0 +1,86 @@
+{
+  "name": "time_snitch",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "electron:dev": "electron .",
+    "start": "concurrently --kill-others \"npm run dev\" \"wait-on http://localhost:3000 && npm run electron:dev\"",
+    "build:renderer": "vite build",
+    "package": "npm run build:renderer && electron-builder"
+  },
+  "keywords": [],
+  "author": {
+    "name": "Dinesh",
+    "email": "dineshsaravanan93@gmail.com"
+  },
+  "homepage": "https://dinesh.com/timepulse",
+  "license": "ISC",
+  "description": "TimePulse Desktop Application",
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "concurrently": "^9.2.1",
+    "electron": "^41.0.2",
+    "electron-builder": "^26.8.1",
+    "postcss": "^8.5.8",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tailwindcss": "^4.2.1",
+    "vite": "^6.4.1",
+    "wait-on": "^8.0.5"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "axios": "^1.13.6",
+    "bcryptjs": "^3.0.3",
+    "chart.js": "^4.5.1",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.3.1",
+    "lucide-react": "^0.577.0",
+    "mysql2": "^3.20.0",
+    "react-chartjs-2": "^5.3.1",
+    "react-router-dom": "^6.30.3",
+    "tailwind-merge": "^3.5.0"
+  },
+  "build": {
+    "appId": "com.timepulse.desktop",
+    "productName": "TimePulse",
+    "copyright": "Copyright © 2024 Dinesh",
+    "directories": {
+      "output": "dist_electron",
+      "buildResources": "public"
+    },
+    "files": [
+      "dist/renderer/**/*",
+      "src/main/**/*",
+      "package.json",
+      ".env",
+      "!web_app/**/*",
+      "!src/renderer/**/*"
+    ],
+    "extraResources": [],
+    "mac": {
+      "target": [
+        { "target": "dmg", "arch": ["arm64", "x64"] }
+      ],
+      "category": "public.app-category.business",
+      "icon": "public/icon.icns",
+      "darkModeSupport": true
+    },
+    "dmg": {
+      "title": "TimePulse Installer",
+      "background": null,
+      "window": { "width": 540, "height": 380 }
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "public/icon.ico"
+    },
+    "linux": {
+      "target": ["AppImage", "deb"],
+      "category": "Office",
+      "icon": "public/icon.png"
+    }
+  }
+}

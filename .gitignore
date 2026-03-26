@@ -1,0 +1,49 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+dist_electron/
+out/
+build/
+.next/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Electron
+base_val
+*.exe
+*.AppImage
+*.deb
+*.dmg
+*.blockmap
+builder-effective-config.yaml
+
+# Project Specific
+timepulse/
+debug-*.js
+test-*.js
+final-verify.js
+temp-*.js

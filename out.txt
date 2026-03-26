@@ -1,0 +1,45 @@
+[dotenv@17.3.1] injecting env (6) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[
+  {
+    id: 1,
+    idle_start: 2026-03-23T06:37:14.000Z,
+    idle_end: null,
+    idle_seconds: null,
+    exception_status: 'pending'
+  },
+  {
+    id: 3,
+    idle_start: 2026-03-23T07:33:34.000Z,
+    idle_end: null,
+    idle_seconds: null,
+    exception_status: 'pending'
+  },
+  {
+    id: 5,
+    idle_start: 2026-03-23T17:00:43.000Z,
+    idle_end: null,
+    idle_seconds: null,
+    exception_status: 'pending'
+  },
+  {
+    id: 6,
+    idle_start: 2026-03-23T22:51:06.000Z,
+    idle_end: null,
+    idle_seconds: null,
+    exception_status: 'pending'
+  },
+  {
+    id: 7,
+    idle_start: 2026-03-23T22:52:39.000Z,
+    idle_end: null,
+    idle_seconds: null,
+    exception_status: 'pending'
+  },
+  {
+    id: 9,
+    idle_start: 2026-03-23T22:53:42.000Z,
+    idle_end: null,
+    idle_seconds: null,
+    exception_status: 'pending'
+  }
+]
